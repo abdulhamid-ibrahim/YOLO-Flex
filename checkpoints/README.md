@@ -8,8 +8,8 @@ using the links below.
 
 | Checkpoint | Dataset | mAP@0.5 | mAP@0.5:0.95 | Epochs | Link |
 |-----------|---------|---------|--------------|--------|------|
-| `best.pt` | VisDrone2019-DET | 31.7% | 16.9% | 157 | [Download](#) |
-| `cowc_best.pt` | COWC | 98.6% | 66.1% | 150 | [Download](#) |
+| `best.pt` | VisDrone2019-DET | 31.7% | 16.9% | 157 | [Download]([#](https://drive.google.com/file/d/1sKisLqxXm3p3Gkslw6UsSmQSb2rhPNkU/view?usp=drive_link)) |
+| `cowc_best.pt` | COWC | 98.6% | 66.1% | 150 | [Download]([#](https://drive.google.com/file/d/1Yc0FyE-OQYdSbyA4lnP9uDoZChAu4tMK/view?usp=drive_link)) |
 
 > Replace `[Download](#)` with your actual Google Drive share links.
 
