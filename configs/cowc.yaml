@@ -1,0 +1,10 @@
+# COWC (Cars Overhead With Context) dataset configuration for YOLO-Flex
+# Update 'path' to your local dataset root
+
+path: data/cowc
+train: train/images
+val:   val/images
+
+nc: 1
+names:
+  0: car
